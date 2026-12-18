@@ -90,6 +90,7 @@ window.SITE = {
     },
     burkolo: {
       heroKep: "img/hero-burkolo.jpg",
+      referenciaKepek: ["img/burkolo-munka1.jpg", "img/burkolo-munka2.jpg", ""],
       cegNev: "Mintaburkoló Kft.",
       cim: "Burkolás precízen, tartós minőségben",
       alcim: "Fürdőszoba, konyha, terasz – ingyenes felméréssel, fix áras ajánlattal.",
