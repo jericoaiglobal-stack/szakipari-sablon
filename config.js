@@ -22,6 +22,25 @@ window.SITE = {
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
       referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Lemeztető csarnokra – 420 m²"]
+    },
+    festo: {
+      cim: "Precíz festés-mázolás, tiszta munkával",
+      alcim: "Lakásfestés, tapétázás, homlokzatfestés – ingyenes felméréssel, fix áras ajánlattal.",
+      szolgaltatasok: [
+        ["Lakásfestés", "Falak és mennyezetek festése, takarással és takarítással."],
+        ["Glettelés", "Sima, egyenletes falfelület festés előtt."],
+        ["Tapétázás", "Tapéta eltávolítása és új tapéta felrakása."],
+        ["Homlokzatfestés", "Időjárásálló homlokzati festés, állványozással."],
+        ["Mázolás", "Ajtók, ablakok, radiátorok, korlátok festése."],
+        ["Penészmentesítés", "Penészes felületek kezelése és tartós festése."]
+      ],
+      gyik: [
+        ["Mennyibe kerül egy felmérés?", "A helyszíni felmérés és az árajánlat ingyenes, kötelezettség nélkül."],
+        ["Mennyi idő alatt készül el egy lakás?", "Egy átlagos lakás festése általában 2–4 nap."],
+        ["Le kell takarnom a bútorokat?", "Nem, a takarást és a takarítást mi végezzük."],
+        ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
+      ],
+      referenciak: ["Háromszobás lakás festése – 85 m²", "Családi ház homlokzat – 210 m²", "Iroda felújító festés – 150 m²"]
     }
   },
   elonyok: [["csapat", "Képzett csapat"], ["felmeres", "Ingyenes felmérés"], ["ar", "Fix áras ajánlat"], ["gyors", "Gyors kivitelezés"]],
