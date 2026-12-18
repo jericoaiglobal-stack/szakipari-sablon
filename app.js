@@ -7,6 +7,9 @@
   function svg(k) { return IC[k] ? '<svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[k] + '</svg>' : esc(k); }
   var parts = c.nev.split(" "), logo = esc(parts[0]) + " <b>" + esc(parts.slice(1).join(" ")) + "</b>";
   if (c.logo) logo = '<img src="' + esc(c.logo) + '" alt="' + esc(c.nev) + '" style="height:36px;width:auto;display:block">';
+  (function () { var ld = document.createElement("script"); ld.type = "application/ld+json";
+    var o = { "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", name: c.nev, description: p.alcim, telephone: c.telefon, email: c.email, address: c.cim, areaServed: c.terulet, url: location.origin + location.pathname };
+    if (c.logo) o.logo = c.logo; ld.textContent = JSON.stringify(o).replace(/</g, "\u003c"); document.head.appendChild(ld); })();
   $("logo").innerHTML = logo; $("logo2").innerHTML = logo;
   document.title = c.nev + " – " + p.cim;
   $("h1").textContent = p.cim; $("h2").textContent = p.alcim;
