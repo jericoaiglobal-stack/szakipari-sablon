@@ -26,6 +26,7 @@ window.SITE = {
       referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Lemeztető csarnokra – 420 m²"]
     },
     festo: {
+      cegNev: "Mintafestő Kft.",
       cim: "Precíz festés-mázolás, tiszta munkával",
       alcim: "Lakásfestés, tapétázás, homlokzatfestés – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
@@ -45,6 +46,7 @@ window.SITE = {
       referenciak: ["Háromszobás lakás festése – 85 m²", "Családi ház homlokzat – 210 m²", "Iroda felújító festés – 150 m²"]
     },
     gipszkarton: {
+      cegNev: "Mintagipsz Kft.",
       cim: "Gipszkartonozás gyorsan, tiszta munkával",
       alcim: "Válaszfal, álmennyezet, tetőtér-beépítés – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
@@ -64,6 +66,7 @@ window.SITE = {
       referenciak: ["Tetőtér-beépítés – 95 m²", "Irodai válaszfalak – 60 fm", "Álmennyezet LED-sávval – 40 m²"]
     },
     villany: {
+      cegNev: "Mintavillany Kft.",
       cim: "Villanyszerelés biztonságosan, szabványosan",
       alcim: "Felújítás, hibaelhárítás, mérőhely-kialakítás – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
@@ -83,6 +86,7 @@ window.SITE = {
       referenciak: ["Családi ház teljes felújítás – 120 m²", "Mérőhely-áthelyezés – 3 fázis", "Üzlethelyiség LED-világítás – 80 m²"]
     },
     burkolo: {
+      cegNev: "Mintaburkoló Kft.",
       cim: "Burkolás precízen, tartós minőségben",
       alcim: "Fürdőszoba, konyha, terasz – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
