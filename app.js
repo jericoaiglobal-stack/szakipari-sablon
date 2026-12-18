@@ -43,3 +43,21 @@
       f.innerHTML = "<p><b>Köszönjük!</b> Megnyílt a levelezője, küldje el az üzenetet.</p>"; }, true);
     f.removeAttribute("onsubmit"); f.onsubmit = null; })();
 })();
+/* Előtte–utána csúszka (saját SVG; kép cserélhető: SITE.elotteUtana = [{elotte:"url", utana:"url", cim:"..."}]) */
+(function () {
+  var rf = document.getElementById("rf"); if (!rf) return;
+  var S = window.SITE || {}, list = S.elotteUtana || [{ cim: "Tetőfelújítás – előtte / utána" }];
+  var OLD = '<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" width="100%" height="100%"><rect width="400" height="240" fill="#8a8f98"/><polygon points="40,140 200,40 360,140" fill="#5b4a3a"/><path d="M90 110l30 10M180 70l25 25M260 90l20 30M300 115l-25 5" stroke="#2d241b" stroke-width="5"/><rect x="70" y="140" width="260" height="100" fill="#b7aa96"/><rect x="180" y="180" width="40" height="60" fill="#6b5b48"/></svg>';
+  var NEW = '<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" width="100%" height="100%"><rect width="400" height="240" fill="#9fd3f5"/><polygon points="40,140 200,40 360,140" fill="#b3412b"/><path d="M80 115h240M120 90h160M160 65h80" stroke="#8c2f1d" stroke-width="3"/><rect x="70" y="140" width="260" height="100" fill="#f1ebe0"/><rect x="180" y="180" width="40" height="60" fill="#0f2742"/></svg>';
+  var sec = document.createElement("div"); sec.className = "ba-wrap";
+  sec.innerHTML = "<style>.ba-wrap{display:grid;gap:16px;margin:24px 0}.ba{position:relative;aspect-ratio:5/3;border-radius:16px;overflow:hidden;touch-action:pan-y;user-select:none}.ba>div{position:absolute;inset:0}.ba img{width:100%;height:100%;object-fit:cover}.ba .u{clip-path:inset(0 0 0 50%)}.ba .h{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;transform:translateX(-2px)}.ba .h:after{content:'\u2194';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:var(--k,#f97316);color:#fff;display:grid;place-items:center;font-weight:700}.ba .t{position:absolute;top:10px;padding:4px 10px;border-radius:99px;background:rgba(0,0,0,.6);color:#fff;font-size:13px}.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}</style>" +
+    list.map(function (x) {
+      var a = x.elotte ? '<img src="' + x.elotte + '" alt="Előtte" loading="lazy">' : OLD, b = x.utana ? '<img src="' + x.utana + '" alt="Utána" loading="lazy">' : NEW;
+      return '<div><div class="ba"><div>' + a + '</div><div class="u">' + b + '</div><div class="h"></div><span class="t" style="left:10px">Előtte</span><span class="t" style="right:10px">Utána</span><input type="range" min="0" max="100" value="50" aria-label="Előtte–utána összehasonlítás"></div><p style="text-align:center;font-weight:600;margin:8px 0 0">' + (x.cim || "") + "</p></div>";
+    }).join("");
+  rf.parentNode.insertBefore(sec, rf.nextSibling);
+  Array.prototype.forEach.call(sec.querySelectorAll(".ba"), function (b) {
+    var r = b.querySelector("input"), u = b.querySelector(".u"), h = b.querySelector(".h");
+    r.addEventListener("input", function () { u.style.clipPath = "inset(0 0 0 " + r.value + "%)"; h.style.left = r.value + "%"; });
+  });
+})();
