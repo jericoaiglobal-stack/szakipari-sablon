@@ -12,7 +12,8 @@
   $("h1").textContent = p.cim; $("h2").textContent = p.alcim;
   $("sz").innerHTML = p.szolgaltatasok.map(function (s) { return '<div class="card"><h3>' + esc(s[0]) + "</h3><p>" + esc(s[1]) + "</p></div>"; }).join("");
   $("el").innerHTML = S.elonyok.map(function (e) { return '<div class="card"><div class="ic">' + svg(e[0]) + "</div><h3>" + esc(e[1]) + "</h3></div>"; }).join("");
-  $("rf").innerHTML = p.referenciak.map(function (x) { return '<div class="ref">' + esc(x) + "</div>"; }).join("");
+  var ART = ['<path d="M10 70L60 30l50 40M22 62v38h76V62M50 100V78h20v22"/>', '<path d="M8 72L50 38l42 34M70 52l22-18 22 18M18 64v36h64V64M78 60v40h28V60"/>', '<path d="M10 66L60 26l50 40M20 58v42h80V58M34 72h16v14H34zM70 72h16v14H70z"/>'];
+  $("rf").innerHTML = p.referenciak.map(function (x, i) { return '<div class="ref" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,var(--s),#1e3a5f)"><svg viewBox="0 0 120 110" width="96" height="88" fill="none" stroke="var(--k)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ART[i % ART.length] + '</svg><span style="color:#fff;font-weight:600;text-align:center;padding:0 8px">' + esc(x) + "</span></div>"; }).join("");
   $("vl").innerHTML = S.velemenyek.map(function (v) { return '<div class="card">★★★★★<p>„' + esc(v[1]) + '”</p><b>' + esc(v[0]) + "</b></div>"; }).join("");
   $("rol").textContent = c.nev + " – tapasztalt szakemberek, megbízható anyagokkal és írásos garanciával dolgozunk.";
   $("tr").textContent = c.terulet + ".";
