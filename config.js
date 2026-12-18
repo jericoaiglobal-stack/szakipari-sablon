@@ -41,6 +41,25 @@ window.SITE = {
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
       referenciak: ["Háromszobás lakás festése – 85 m²", "Családi ház homlokzat – 210 m²", "Iroda felújító festés – 150 m²"]
+    },
+    gipszkarton: {
+      cim: "Gipszkartonozás gyorsan, tiszta munkával",
+      alcim: "Válaszfal, álmennyezet, tetőtér-beépítés – ingyenes felméréssel, fix áras ajánlattal.",
+      szolgaltatasok: [
+        ["Válaszfalak", "Gyors, száraz építésű falak lakásba, irodába."],
+        ["Álmennyezet", "Sík és lépcsős álmennyezet, rejtett világítással is."],
+        ["Tetőtér-beépítés", "Szigetelés és burkolás lakható tetőtérhez."],
+        ["Falburkolás", "Egyenetlen falak síkba hozása gipszkartonnal."],
+        ["Hő- és hangszigetelés", "Csendesebb, melegebb terek ásványgyapottal."],
+        ["Glettelés, csiszolás", "Festésre kész, sima felület átadása."]
+      ],
+      gyik: [
+        ["Mennyibe kerül egy felmérés?", "A helyszíni felmérés és az árajánlat ingyenes, kötelezettség nélkül."],
+        ["Mennyi idő alatt készül el egy válaszfal?", "Egy átlagos válaszfal általában 1–2 nap alatt elkészül."],
+        ["Nagy kosszal jár a munka?", "Száraz technológia, a munkaterületet takarítva adjuk át."],
+        ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
+      ],
+      referenciak: ["Tetőtér-beépítés – 95 m²", "Irodai válaszfalak – 60 fm", "Álmennyezet LED-sávval – 40 m²"]
     }
   },
   elonyok: [["csapat", "Képzett csapat"], ["felmeres", "Ingyenes felmérés"], ["ar", "Fix áras ajánlat"], ["gyors", "Gyors kivitelezés"]],
