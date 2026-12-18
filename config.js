@@ -22,6 +22,7 @@ window.SITE = {
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
       referenciaKepek: ["img/munka1.jpg", "img/munka3.jpg", "img/munka2.jpg"] /* opcionális fotók a Munkáinkhoz; üres = SVG */,
+      heroVideo: "video/hero.mp4" /* opcionális videós fejléc (MP4, hang nélkül); üres = állókép */,
       referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Lemeztető csarnokra – 420 m²"]
     },
     festo: {
