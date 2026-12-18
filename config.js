@@ -1,6 +1,6 @@
 // Egy helyen cserélhető: cégadatok, színek, szakma tartalma.
 window.SITE = {
-  ceg: { nev: "Mintatető Kft.", telefon: "+36 20 123 4567", email: "info@mintateto.hu", terulet: "Kecskemét és 50 km-es körzete", cim: "6000 Kecskemét, Minta u. 1." },
+  ceg: { nev: "Mintatető Kft.", telefon: "+36 20 123 4567", email: "info@mintateto.hu", terulet: "Kecskemét és 50 km-es körzete", cim: "6000 Kecskemét, Minta u. 1.", logo: "" /* opcionális: logó kép URL-je, üresen szöveges logó */ },
   szinek: { sotet: "#0f2340", kiemelt: "#f28c1b", hatter: "#f5f7fa" },
   szakma: "tetofedo",
   csomagok: {
