@@ -20,6 +20,7 @@ form{display:grid;gap:10px}input,textarea,select{padding:12px;border:1px solid #
 footer{background:var(--s);color:#cfd8e6;padding:30px 20px}footer h4{color:var(--k)}
 .bar{position:fixed;left:0;right:0;bottom:0;display:flex;z-index:20}.bar a{flex:1;text-align:center;padding:18px;font-weight:700;color:#fff;text-decoration:none;background:var(--s)}.bar a+a{background:var(--k)}
 @media(min-width:900px){#mb{display:none}nav{display:flex!important;gap:18px;padding:0;background:none}nav a{border:0}nav .btn{margin:0;width:auto}.bar{display:none}body{padding-bottom:0}}
+details{background:#fff;border-radius:10px;margin:10px 0;padding:14px 16px;box-shadow:0 2px 8px rgba(0,0,0,.06)}summary{font-weight:700;cursor:pointer;color:var(--s)}details p{margin:10px 0 0}
 </style></head><body>
 <header><div class="logo" id="logo"></div><button id="mb" aria-label="Menü">☰</button></header>
 <nav id="nav"><a href="#szolg">Szolgáltatások</a><a href="#miert">Miért mi?</a><a href="#munkak">Munkáink</a><a href="#vel">Vélemények</a><a href="#rolunk">Rólunk</a><a href="#ter">Szolgáltatási terület</a><a href="#kapcs">Kapcsolat</a><a class="tel" href="#">📞 Hívás</a><a class="btn" href="#kapcs">Ajánlatot kérek</a></nav>
@@ -30,6 +31,7 @@ footer{background:var(--s);color:#cfd8e6;padding:30px 20px}footer h4{color:var(-
 <section id="vel"><h2>Vélemények</h2><div class="grid" id="vl"></div></section>
 <section id="rolunk"><h2>Rólunk</h2><p id="rol"></p></section>
 <section id="ter"><h2>Szolgáltatási terület</h2><p id="tr"></p></section>
+<section id="gyik"><h2>Gyakori kérdések</h2><div id="gy"></div></section>
 <section id="kapcs"><h2>Ajánlatkérés</h2><form onsubmit="event.preventDefault();this.innerHTML='<p><b>Köszönjük!</b> Hamarosan keressük. (Demó – nem küld adatot.)</p>'">
 <input required placeholder="Név"><input required type="tel" placeholder="Telefonszám"><input type="email" placeholder="E-mail"><select id="sel"></select><textarea rows="4" placeholder="Rövid leírás"></textarea><button class="btn">Ajánlatot kérek</button></form></section>
 <footer><div class="grid"><div><div class="logo" id="logo2"></div><p id="ft"></p></div><div><h4>Gyorslinkek</h4><a href="#szolg">Szolgáltatások</a><br><a href="#munkak">Munkáink</a><br><a href="#kapcs">Kapcsolat</a></div><div><h4>Elérhetőség</h4><p id="fe"></p></div></div><p style="opacity:.6;font-size:13px">© <span id="ev"></span> – Demó sablon, kitalált próbaadatokkal.</p></footer>
