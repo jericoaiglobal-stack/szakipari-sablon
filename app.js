@@ -1,5 +1,5 @@
 (function () {
-  var S = window.SITE, c = S.ceg, p = S.csomagok[S.szakma], $ = function (i) { return document.getElementById(i); };
+  var S = window.SITE, c = S.ceg, q = new URLSearchParams(location.search).get("szakma"), sk = (q && S.csomagok[q]) ? q : S.szakma, p = S.csomagok[sk], $ = function (i) { return document.getElementById(i); };
   var r = document.documentElement.style;
   r.setProperty("--s", S.szinek.sotet); r.setProperty("--k", S.szinek.kiemelt); r.setProperty("--h", S.szinek.hatter);
   function esc(t) { return String(t).replace(/[&<>"']/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]; }); }
@@ -24,4 +24,10 @@
   document.querySelectorAll(".tel").forEach(function (a) { a.href = tel; });
   $("mb").onclick = function () { $("nav").classList.toggle("open"); };
   document.querySelectorAll("#nav a").forEach(function (a) { a.onclick = function () { $("nav").classList.remove("open"); }; });
+  var NV = { tetofedo: "Tetőfedő", festo: "Festő", gipszkarton: "Gipszkartonos", villany: "Villanyszerelő", burkolo: "Burkoló" };
+  var ds = document.createElement("select"); ds.setAttribute("aria-label", "Demó: szakma váltása");
+  ds.style.cssText = "position:fixed;top:72px;right:8px;z-index:60;padding:6px 8px;border-radius:8px;border:2px solid var(--k);background:#fff;font:600 13px system-ui;box-shadow:0 2px 8px rgba(0,0,0,.2)";
+  ds.innerHTML = Object.keys(S.csomagok).map(function (k) { return '<option value="' + esc(k) + '"' + (k === sk ? " selected" : "") + ">Demó: " + esc(NV[k] || k) + "</option>"; }).join("");
+  ds.onchange = function () { location.search = "?szakma=" + encodeURIComponent(ds.value); };
+  document.body.appendChild(ds);
 })();
