@@ -66,7 +66,7 @@ window.SITE = {
       referenciak: ["Tetőtér-beépítés – 95 m²", "Irodai válaszfalak – 60 fm", "Álmennyezet LED-sávval – 40 m²"]
     },
     villany: {
-      cegNev: "Mintavillany Kft.",
+      cegNev: "Mintavillany Kft.", heroKep: "img/hero-villany.jpg",
       cim: "Villanyszerelés biztonságosan, szabványosan",
       alcim: "Felújítás, hibaelhárítás, mérőhely-kialakítás – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
