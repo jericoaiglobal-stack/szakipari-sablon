@@ -6,6 +6,7 @@
   var IC = { csapat: '<path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-7 8a7 7 0 0 1 14 0"/>', felmeres: '<path d="M9 4h6v3H9zM6 6h12v15H6zM9 12l2 2 4-4"/>', ar: '<path d="M3 12l9-9h8v8l-9 9zM16 8h.01"/>', gyors: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>' };
   function svg(k) { return IC[k] ? '<svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[k] + '</svg>' : esc(k); }
   var parts = c.nev.split(" "), logo = esc(parts[0]) + " <b>" + esc(parts.slice(1).join(" ")) + "</b>";
+  if (c.logo) logo = '<img src="' + esc(c.logo) + '" alt="' + esc(c.nev) + '" style="height:36px;width:auto;display:block">';
   $("logo").innerHTML = logo; $("logo2").innerHTML = logo;
   document.title = c.nev + " – " + p.cim;
   $("h1").textContent = p.cim; $("h2").textContent = p.alcim;
