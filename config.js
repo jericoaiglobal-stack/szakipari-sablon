@@ -1,0 +1,23 @@
+// Egy helyen cserélhető: cégadatok, színek, szakma tartalma.
+window.SITE = {
+  ceg: { nev: "Mintatető Kft.", telefon: "+36 20 123 4567", email: "info@mintateto.hu", terulet: "Kecskemét és 50 km-es körzete", cim: "6000 Kecskemét, Minta u. 1." },
+  szinek: { sotet: "#0f2340", kiemelt: "#f28c1b", hatter: "#f5f7fa" },
+  szakma: "tetofedo",
+  csomagok: {
+    tetofedo: {
+      cim: "Megbízható tetőfedés, garanciával",
+      alcim: "Új tető, felújítás, beázás-javítás és ereszcsatorna – ingyenes helyszíni felméréssel, fix áras ajánlattal.",
+      szolgaltatasok: [
+        ["Új tető készítése", "Cserép-, lemez- és zsindelyfedés tervezéstől az átadásig."],
+        ["Tetőfelújítás", "Régi héjazat cseréje, lécezés, fóliázás, hőszigetelés."],
+        ["Beázás-javítás", "Gyors hibafeltárás és tartós javítás, akár sürgősen is."],
+        ["Ereszcsatorna", "Csatornák, lefolyók szerelése és cseréje."],
+        ["Tetőablak beépítés", "Világos tetőtér szakszerű, vízzáró beépítéssel."],
+        ["Bádogos munkák", "Szegélyek, kéménybádogozás, párkányok."]
+      ],
+      referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Lemeztető csarnokra – 420 m²"]
+    }
+  },
+  elonyok: [["👷", "Képzett csapat"], ["📋", "Ingyenes felmérés"], ["💰", "Fix áras ajánlat"], ["⚡", "Gyors kivitelezés"]],
+  velemenyek: [["Kovács P.", "Pontosak voltak, a tető határidőre elkészült."], ["Nagy E.", "Beázásnál másnap kijöttek, azóta semmi gond."], ["Tóth G.", "Korrekt ár, tiszta munkaterület."]]
+};
