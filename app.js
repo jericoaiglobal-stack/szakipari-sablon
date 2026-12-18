@@ -1,5 +1,8 @@
 (function () {
   var S = window.SITE, c = S.ceg, q = new URLSearchParams(location.search).get("szakma"), sk = (q && S.csomagok[q]) ? q : S.szakma, p = S.csomagok[sk], $ = function (i) { return document.getElementById(i); };
+  /* Szakmánkénti demó-cégnév és fejlécfotó: csomag.cegNev, csomag.heroKep (más szakmánál a tetős fotó nem jelenik meg) */
+  if (p.cegNev) c = Object.assign({}, c, { nev: p.cegNev });
+  (function () { var h = document.querySelector(".hero"); if (!h) return; if (p.heroKep) h.style.backgroundImage = "linear-gradient(rgba(11,31,58,.75),rgba(11,31,58,.55)),url(\"" + p.heroKep + "\")"; else if (sk !== S.szakma) h.style.backgroundImage = "linear-gradient(135deg,var(--s),#1e3a5f)"; })();
   var r = document.documentElement.style;
   var qs = new URLSearchParams(location.search).get("szin"); if (qs && S.szinsemak && S.szinsemak[qs]) S.szinek = S.szinsemak[qs];
   r.setProperty("--s", S.szinek.sotet); r.setProperty("--k", S.szinek.kiemelt); r.setProperty("--h", S.szinek.hatter);
@@ -46,7 +49,8 @@
 /* Előtte–utána csúszka (saját SVG; kép cserélhető: SITE.elotteUtana = [{elotte:"url", utana:"url", cim:"..."}]) */
 (function () {
   var rf = document.getElementById("rf"); if (!rf) return;
-  var S = window.SITE || {}, list = S.elotteUtana || [{ cim: "Tetőfelújítás – előtte / utána" }];
+  var S = window.SITE || {}, q2 = new URLSearchParams(location.search).get("szakma"), sk2 = (q2 && S.csomagok && S.csomagok[q2]) ? q2 : S.szakma, p2 = (S.csomagok || {})[sk2] || {};
+  var list = p2.elotteUtana || (sk2 === S.szakma ? (S.elotteUtana || [{ cim: "Tetőfelújítás – előtte / utána" }]) : null); if (!list || !list.length) return;
   var OLD = '<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" width="100%" height="100%"><rect width="400" height="240" fill="#8a8f98"/><polygon points="40,140 200,40 360,140" fill="#5b4a3a"/><path d="M90 110l30 10M180 70l25 25M260 90l20 30M300 115l-25 5" stroke="#2d241b" stroke-width="5"/><rect x="70" y="140" width="260" height="100" fill="#b7aa96"/><rect x="180" y="180" width="40" height="60" fill="#6b5b48"/></svg>';
   var NEW = '<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" width="100%" height="100%"><rect width="400" height="240" fill="#9fd3f5"/><polygon points="40,140 200,40 360,140" fill="#b3412b"/><path d="M80 115h240M120 90h160M160 65h80" stroke="#8c2f1d" stroke-width="3"/><rect x="70" y="140" width="260" height="100" fill="#f1ebe0"/><rect x="180" y="180" width="40" height="60" fill="#0f2742"/></svg>';
   var sec = document.createElement("div"); sec.className = "ba-wrap";
