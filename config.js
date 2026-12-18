@@ -43,6 +43,7 @@ window.SITE = {
         ["Le kell takarnom a bútorokat?", "Nem, a takarást és a takarítást mi végezzük."],
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
+      referenciaKepek: ["img/festo-munka1.jpg", "img/festo-munka2.jpg", "img/festo-munka3.jpg"],
       referenciak: ["Háromszobás lakás festése – 85 m²", "Családi ház homlokzat – 210 m²", "Iroda felújító festés – 150 m²"]
     },
     gipszkarton: {
