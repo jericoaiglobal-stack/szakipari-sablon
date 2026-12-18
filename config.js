@@ -26,7 +26,7 @@ window.SITE = {
       referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Lemeztető csarnokra – 420 m²"]
     },
     festo: {
-      cegNev: "Mintafestő Kft.",
+      cegNev: "Mintafestő Kft.", heroKep: "img/hero-festo.jpg",
       cim: "Precíz festés-mázolás, tiszta munkával",
       alcim: "Lakásfestés, tapétázás, homlokzatfestés – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
