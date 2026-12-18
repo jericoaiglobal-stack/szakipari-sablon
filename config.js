@@ -21,7 +21,7 @@ window.SITE = {
         ["Vállalnak sürgős beázás-javítást?", "Igen, sürgős esetben akár másnap kimegyünk."],
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
-      referenciaKepek: ["img/munka1.jpg", "", "img/munka2.jpg"] /* opcionális fotók a Munkáinkhoz; üres = SVG */,
+      referenciaKepek: ["img/munka1.jpg", "img/munka3.jpg", "img/munka2.jpg"] /* opcionális fotók a Munkáinkhoz; üres = SVG */,
       referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Lemeztető csarnokra – 420 m²"]
     },
     festo: {
