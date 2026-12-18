@@ -46,7 +46,7 @@ window.SITE = {
       referenciak: ["Háromszobás lakás festése – 85 m²", "Családi ház homlokzat – 210 m²", "Iroda felújító festés – 150 m²"]
     },
     gipszkarton: {
-      cegNev: "Mintagipsz Kft.",
+      cegNev: "Mintagipsz Kft.", heroKep: "img/hero-gipsz.jpg",
       cim: "Gipszkartonozás gyorsan, tiszta munkával",
       alcim: "Válaszfal, álmennyezet, tetőtér-beépítés – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
