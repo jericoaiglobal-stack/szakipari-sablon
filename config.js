@@ -18,6 +18,6 @@ window.SITE = {
       referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Lemeztető csarnokra – 420 m²"]
     }
   },
-  elonyok: [["👷", "Képzett csapat"], ["📋", "Ingyenes felmérés"], ["💰", "Fix áras ajánlat"], ["⚡", "Gyors kivitelezés"]],
+  elonyok: [["csapat", "Képzett csapat"], ["felmeres", "Ingyenes felmérés"], ["ar", "Fix áras ajánlat"], ["gyors", "Gyors kivitelezés"]],
   velemenyek: [["Kovács P.", "Pontosak voltak, a tető határidőre elkészült."], ["Nagy E.", "Beázásnál másnap kijöttek, azóta semmi gond."], ["Tóth G.", "Korrekt ár, tiszta munkaterület."]]
 };
