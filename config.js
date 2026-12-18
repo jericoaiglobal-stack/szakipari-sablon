@@ -115,3 +115,5 @@ window.SITE.szinsemak = {
   kek_turkiz: { sotet: "#0d2a4a", kiemelt: "#19b3b1", hatter: "#f3f8fa" }
 };
 if (window.SITE.szinsemak[window.SITE.szinsema]) window.SITE.szinek = window.SITE.szinsemak[window.SITE.szinsema];
+/* Előtte–utána csúszka fotói (cserélhető a vevő saját képeire) */
+window.SITE.elotteUtana = [{ elotte: "img/elotte1.jpg", utana: "img/utana1.jpg", cim: "Családi ház tetőcseréje – előtte / utána" }];
