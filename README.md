@@ -20,3 +20,7 @@ A demóban szereplő cég és adatok kitaláltak.
 
 ## Űrlap e-mailben (opcionális)
 A `config.js`-ben `ceg.urlapMailto: true` esetén az ajánlatkérő űrlap a látogató levelezőprogramjában előre kitöltött e-mailt nyit a `ceg.email` címre. Alapértelmezés: `false` (demó, nem küld adatot).
+
+## Színséma
+A `config.js` végén a `szinsema` értékkel egy kész színsémát lehet választani (a presetek nevei ugyanott láthatók). Saját színekhez a `szinek` mezőt kell átírni.
+A demóban a `?szin=<név>` paraméterrel élőben is kipróbálható, a `?szakma=` paraméterrel együtt is (pl. `?szakma=festo&szin=<név>`).
