@@ -2,7 +2,7 @@
   var S = window.SITE, c = S.ceg, q = new URLSearchParams(location.search).get("szakma"), sk = (q && S.csomagok[q]) ? q : S.szakma, p = S.csomagok[sk], $ = function (i) { return document.getElementById(i); };
   /* Szakmánkénti demó-cégnév és fejlécfotó: csomag.cegNev, csomag.heroKep (más szakmánál a tetős fotó nem jelenik meg) */
   if (p.cegNev) c = Object.assign({}, c, { nev: p.cegNev });
-  (function () { var h = document.querySelector(".hero"); if (!h) return; if (p.heroKep) h.style.backgroundImage = "linear-gradient(rgba(11,31,58,.75),rgba(11,31,58,.55)),url(\"" + p.heroKep + "\")"; else if (sk !== S.szakma) h.style.backgroundImage = "linear-gradient(135deg,var(--s),#1e3a5f)"; })();
+  (function () { var h = document.querySelector(".hero"); if (!h) return; if (p.heroKep) h.style.backgroundImage = "url(\"" + p.heroKep + "\")"; else if (sk !== S.szakma) h.style.backgroundImage = "linear-gradient(135deg,var(--s),#1e3a5f)"; })();
   var r = document.documentElement.style;
   var qs = new URLSearchParams(location.search).get("szin"); if (qs && S.szinsemak && S.szinsemak[qs]) S.szinek = S.szinsemak[qs];
   r.setProperty("--s", S.szinek.sotet); r.setProperty("--k", S.szinek.kiemelt); r.setProperty("--h", S.szinek.hatter);
