@@ -117,4 +117,5 @@ window.SITE.szinsemak = {
 };
 if (window.SITE.szinsemak[window.SITE.szinsema]) window.SITE.szinek = window.SITE.szinsemak[window.SITE.szinsema];
 /* Előtte–utána csúszka fotói (cserélhető a vevő saját képeire) */
-window.SITE.elotteUtana = [{ elotte: "img/elotte1.jpg", utana: "img/utana1.jpg", cim: "Családi ház tetőcseréje – előtte / utána" }];
+window.SITE.elotteUtana = [{ elotte: "img/elotte1.jpg", utana: "img/utana1.jpg", cim: "Családi ház tetőcseréje – előtte / utána" },
+  { elotte: "img/elotte2.jpg", utana: "img/utana2.jpg", cim: "Régi parasztház új cseréptetővel – előtte / utána" }];
