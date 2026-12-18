@@ -60,6 +60,25 @@ window.SITE = {
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
       referenciak: ["Tetőtér-beépítés – 95 m²", "Irodai válaszfalak – 60 fm", "Álmennyezet LED-sávval – 40 m²"]
+    },
+    villany: {
+      cim: "Villanyszerelés biztonságosan, szabványosan",
+      alcim: "Felújítás, hibaelhárítás, mérőhely-kialakítás – ingyenes felméréssel, fix áras ajánlattal.",
+      szolgaltatasok: [
+        ["Teljes felújítás", "Lakások, házak elektromos hálózatának cseréje."],
+        ["Hibaelhárítás", "Gyors kiszállás áramkimaradás, zárlat esetén."],
+        ["Mérőhely-kialakítás", "Szabványos mérőhely, ügyintézéssel együtt."],
+        ["Világítástechnika", "LED-es és rejtett világítás tervezése, szerelése."],
+        ["Érintésvédelmi mérés", "Felülvizsgálat és jegyzőkönyv kiállítása."],
+        ["Okosotthon", "Okos kapcsolók, időzítők, távvezérlés telepítése."]
+      ],
+      gyik: [
+        ["Mennyibe kerül egy felmérés?", "A helyszíni felmérés és az árajánlat ingyenes, kötelezettség nélkül."],
+        ["Mennyi idő egy lakás felújítása?", "Egy átlagos lakás teljes felújítása általában 3–5 nap."],
+        ["Vállalnak sürgős hibaelhárítást?", "Igen, hibaelhárításra lehetőség szerint még aznap kimegyünk."],
+        ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
+      ],
+      referenciak: ["Családi ház teljes felújítás – 120 m²", "Mérőhely-áthelyezés – 3 fázis", "Üzlethelyiség LED-világítás – 80 m²"]
     }
   },
   elonyok: [["csapat", "Képzett csapat"], ["felmeres", "Ingyenes felmérés"], ["ar", "Fix áras ajánlat"], ["gyors", "Gyors kivitelezés"]],
