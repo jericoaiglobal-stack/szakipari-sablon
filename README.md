@@ -17,3 +17,6 @@ munkáink, vélemények, rólunk, szolgáltatási terület, GYIK, ajánlatkérő
 Statikus oldal (index.html, config.js, app.js): GitHub Pages, Netlify vagy bármely tárhely. Az űrlap a demóban nem küld adatot; élesben űrlapszolgáltatáshoz kell kötni.
 
 A demóban szereplő cég és adatok kitaláltak.
+
+## Űrlap e-mailben (opcionális)
+A `config.js`-ben `ceg.urlapMailto: true` esetén az ajánlatkérő űrlap a látogató levelezőprogramjában előre kitöltött e-mailt nyit a `ceg.email` címre. Alapértelmezés: `false` (demó, nem küld adatot).
