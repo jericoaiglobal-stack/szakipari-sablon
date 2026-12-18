@@ -79,6 +79,25 @@ window.SITE = {
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
       referenciak: ["Családi ház teljes felújítás – 120 m²", "Mérőhely-áthelyezés – 3 fázis", "Üzlethelyiség LED-világítás – 80 m²"]
+    },
+    burkolo: {
+      cim: "Burkolás precízen, tartós minőségben",
+      alcim: "Fürdőszoba, konyha, terasz – ingyenes felméréssel, fix áras ajánlattal.",
+      szolgaltatasok: [
+        ["Fürdőszoba-felújítás", "Bontástól a kész burkolatig, vízszigeteléssel."],
+        ["Padlóburkolás", "Járólap, nagyformátumú lapok, laminált és vinyl padló."],
+        ["Falburkolás", "Csempézés konyhában, fürdőben, mosdóknál."],
+        ["Teraszburkolás", "Fagyálló burkolat, lejtésképzéssel."],
+        ["Aljzatkiegyenlítés", "Sík, terhelhető alap a tartós burkolathoz."],
+        ["Fugázás, javítás", "Régi fugák cseréje, sérült lapok pótlása."]
+      ],
+      gyik: [
+        ["Mennyibe kerül egy felmérés?", "A helyszíni felmérés és az árajánlat ingyenes, kötelezettség nélkül."],
+        ["Mennyi idő egy fürdőszoba?", "Egy átlagos fürdőszoba burkolása általában 5–8 munkanap."],
+        ["Az anyagot is beszerzik?", "Igen, kérésre segítünk a választásban és a beszerzésben is."],
+        ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
+      ],
+      referenciak: ["Fürdőszoba teljes felújítás – 8 m²", "Nappali nagyformátumú padló – 45 m²", "Fagyálló teraszburkolat – 30 m²"]
     }
   },
   elonyok: [["csapat", "Képzett csapat"], ["felmeres", "Ingyenes felmérés"], ["ar", "Fix áras ajánlat"], ["gyors", "Gyors kivitelezés"]],
