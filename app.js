@@ -61,3 +61,18 @@
     r.addEventListener("input", function () { u.style.clipPath = "inset(0 0 0 " + r.value + "%)"; h.style.left = r.value + "%"; });
   });
 })();
+
+/* Videós fejléc: csomag.heroVideo (pl. "video/hero.mp4"); üresen hagyva az állókép marad. Csak akkor látszik, ha ténylegesen lejátszódik. */
+(function () {
+  var S = window.SITE || {}, C = S.csomagok || {}, q = new URLSearchParams(location.search).get("szakma"),
+    p = C[(q && C[q]) ? q : S.szakma] || {}, v = p.heroVideo, h = document.querySelector(".hero");
+  if (!h || !v || !/^[\w.\/:-]+$/.test(v)) return;
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var el = document.createElement("video");
+  el.className = "hero-video"; el.muted = true; el.defaultMuted = true; el.loop = true; el.autoplay = true; el.playsInline = true;
+  el.setAttribute("muted", ""); el.setAttribute("playsinline", ""); el.setAttribute("aria-hidden", "true"); el.setAttribute("preload", "auto");
+  el.addEventListener("playing", function () { el.classList.add("on"); });
+  el.src = v;
+  h.insertBefore(el, h.firstChild);
+  var pr = el.play && el.play(); if (pr && pr.catch) pr.catch(function () {});
+})();
