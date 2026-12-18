@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Szakipari sablon – demó</title>
+<style>
+:root{--s:#0f2340;--k:#f28c1b;--h:#f5f7fa}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#1b2430;background:#fff;padding-bottom:64px}
+a{color:inherit}header{position:sticky;top:0;background:var(--s);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;z-index:10}
+.logo{font-weight:800;font-size:18px}.logo b{color:var(--k)}
+.btn{display:inline-block;background:var(--k);color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer}
+.ghost{background:transparent;border:2px solid #fff}
+#mb{background:none;border:0;color:#fff;font-size:26px}
+nav{display:none;background:var(--s);padding:8px 16px 16px}nav.open{display:block}nav a{display:block;color:#fff;padding:10px 0;border-bottom:1px solid #ffffff22;text-decoration:none}
+nav .btn{margin-top:10px;width:100%;text-align:center}
+.hero{background:linear-gradient(135deg,var(--s),#1d3a66);color:#fff;padding:48px 20px}.hero h1{font-size:30px;margin:0 0 12px}.hero p{opacity:.9}
+section{padding:40px 20px;max-width:1100px;margin:auto}h2{color:var(--s);font-size:26px}h2::after{content:"";display:block;width:48px;height:4px;background:var(--k);margin-top:8px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--h);border-radius:14px;padding:18px}.card h3{margin:0 0 6px;color:var(--s)}
+.ic{font-size:30px}.ref{height:150px;border-radius:14px;background:linear-gradient(160deg,var(--s) 0 55%,var(--k) 55%);color:#fff;display:flex;align-items:flex-end;padding:14px;font-weight:700}
+form{display:grid;gap:10px}input,textarea,select{padding:12px;border:1px solid #c9d1dc;border-radius:10px;font:inherit}
+footer{background:var(--s);color:#cfd8e6;padding:30px 20px}footer h4{color:var(--k)}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;z-index:20}.bar a{flex:1;text-align:center;padding:18px;font-weight:700;color:#fff;text-decoration:none;background:var(--s)}.bar a+a{background:var(--k)}
+@media(min-width:900px){#mb{display:none}nav{display:flex!important;gap:18px;padding:0;background:none}nav a{border:0}nav .btn{margin:0;width:auto}.bar{display:none}body{padding-bottom:0}}
+</style></head><body>
+<header><div class="logo" id="logo"></div><button id="mb" aria-label="Menü">☰</button></header>
+<nav id="nav"><a href="#szolg">Szolgáltatások</a><a href="#miert">Miért mi?</a><a href="#munkak">Munkáink</a><a href="#vel">Vélemények</a><a href="#rolunk">Rólunk</a><a href="#ter">Szolgáltatási terület</a><a href="#kapcs">Kapcsolat</a><a class="tel" href="#">📞 Hívás</a><a class="btn" href="#kapcs">Ajánlatot kérek</a></nav>
+<div class="hero"><h1 id="h1"></h1><p id="h2"></p><a class="btn" href="#kapcs">Ajánlatot kérek</a> <a class="btn ghost tel" href="#">📞 Hívás</a></div>
+<section id="szolg"><h2>Szolgáltatások</h2><div class="grid" id="sz"></div></section>
+<section id="miert"><h2>Miért mi?</h2><div class="grid" id="el"></div></section>
+<section id="munkak"><h2>Munkáink</h2><div class="grid" id="rf"></div></section>
+<section id="vel"><h2>Vélemények</h2><div class="grid" id="vl"></div></section>
+<section id="rolunk"><h2>Rólunk</h2><p id="rol"></p></section>
+<section id="ter"><h2>Szolgáltatási terület</h2><p id="tr"></p></section>
+<section id="kapcs"><h2>Ajánlatkérés</h2><form onsubmit="event.preventDefault();this.innerHTML='<p><b>Köszönjük!</b> Hamarosan keressük. (Demó – nem küld adatot.)</p>'">
+<input required placeholder="Név"><input required type="tel" placeholder="Telefonszám"><input type="email" placeholder="E-mail"><select id="sel"></select><textarea rows="4" placeholder="Rövid leírás"></textarea><button class="btn">Ajánlatot kérek</button></form></section>
+<footer><div class="grid"><div><div class="logo" id="logo2"></div><p id="ft"></p></div><div><h4>Gyorslinkek</h4><a href="#szolg">Szolgáltatások</a><br><a href="#munkak">Munkáink</a><br><a href="#kapcs">Kapcsolat</a></div><div><h4>Elérhetőség</h4><p id="fe"></p></div></div><p style="opacity:.6;font-size:13px">© <span id="ev"></span> – Demó sablon, kitalált próbaadatokkal.</p></footer>
+<div class="bar"><a class="tel" href="#">📞 Hívás</a><a href="#kapcs">Ajánlatot kérek</a></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
