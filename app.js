@@ -35,4 +35,10 @@
   ds.innerHTML = Object.keys(S.csomagok).map(function (k) { return '<option value="' + esc(k) + '"' + (k === sk ? " selected" : "") + ">Demó: " + esc(NV[k] || k) + "</option>"; }).join("");
   ds.onchange = function () { location.search = "?szakma=" + encodeURIComponent(ds.value); };
   document.body.appendChild(ds);
+  (function () { var f = document.querySelector("#kapcs form"); if (!f || !c.urlapMailto || !c.email) return;
+    f.addEventListener("submit", function (e) { e.preventDefault(); e.stopImmediatePropagation();
+      var t = Array.prototype.map.call(f.querySelectorAll("input,textarea,select"), function (x) { if (x.type === "checkbox" || x.type === "submit" || !x.value) return ""; return (x.name || x.id || "mezo") + ": " + x.value; }).filter(Boolean).join("\n");
+      location.href = "mailto:" + encodeURIComponent(c.email) + "?subject=" + encodeURIComponent("Ajánlatkérés – " + c.nev) + "&body=" + encodeURIComponent(t);
+      f.innerHTML = "<p><b>Köszönjük!</b> Megnyílt a levelezője, küldje el az üzenetet.</p>"; }, true);
+    f.removeAttribute("onsubmit"); f.onsubmit = null; })();
 })();
