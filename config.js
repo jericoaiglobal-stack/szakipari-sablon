@@ -103,3 +103,14 @@ window.SITE = {
   elonyok: [["csapat", "Képzett csapat"], ["felmeres", "Ingyenes felmérés"], ["ar", "Fix áras ajánlat"], ["gyors", "Gyors kivitelezés"]],
   velemenyek: [["Kovács P.", "Pontosak voltak, a tető határidőre elkészült."], ["Nagy E.", "Beázásnál másnap kijöttek, azóta semmi gond."], ["Tóth G.", "Korrekt ár, tiszta munkaterület."]]
 };
+
+// Kész színsémák: írd be a nevét a szinsema mezőbe (pl. "zold"), vagy hagyd üresen a fenti szinek használatához.
+window.SITE.szinsema = "";
+window.SITE.szinsemak = {
+  kek_narancs: { sotet: "#0f2340", kiemelt: "#f28c1b", hatter: "#f5f7fa" },
+  zold: { sotet: "#16352a", kiemelt: "#4caf50", hatter: "#f4f8f5" },
+  bordo: { sotet: "#3a1020", kiemelt: "#d4a24c", hatter: "#faf6f3" },
+  grafit_sarga: { sotet: "#22252a", kiemelt: "#f2c21b", hatter: "#f6f6f4" },
+  kek_turkiz: { sotet: "#0d2a4a", kiemelt: "#19b3b1", hatter: "#f3f8fa" }
+};
+if (window.SITE.szinsemak[window.SITE.szinsema]) window.SITE.szinek = window.SITE.szinsemak[window.SITE.szinsema];
