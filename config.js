@@ -15,6 +15,12 @@ window.SITE = {
         ["Tetőablak beépítés", "Világos tetőtér szakszerű, vízzáró beépítéssel."],
         ["Bádogos munkák", "Szegélyek, kéménybádogozás, párkányok."]
       ],
+      gyik: [
+        ["Mennyibe kerül egy felmérés?", "A helyszíni felmérés és az árajánlat ingyenes, kötelezettség nélkül."],
+        ["Mennyi idő alatt készül el egy új tető?", "Egy átlagos családi háznál általában 1–2 hét, az időjárástól függően."],
+        ["Vállalnak sürgős beázás-javítást?", "Igen, sürgős esetben akár másnap kimegyünk."],
+        ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
+      ],
       referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Lemeztető csarnokra – 420 m²"]
     }
   },
