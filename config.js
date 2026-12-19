@@ -49,7 +49,7 @@ window.SITE = {
     },
     gipszkarton: {
       cegNev: "Mintagipsz Kft.", heroKep: "img/hero-gipsz.jpg", heroVideo: "video/hero-gipsz.mp4",
-      elotteUtana: [{ elotte: "img/gipsz-elotte1.jpg", utana: "img/gipsz-utana1.jpg", cim: "Tetőtér-beépítés gipszkartonnal – előtte / utána" }, { elotte: "img/gipsz-elotte2.jpg", utana: "img/gipsz-utana2.jpg", cim: "Válaszfal építése gipszkartonnal – előtte / utána" }],
+      elotteUtana: [{ elotte: "img/gipsz-elotte1.jpg", utana: "img/gipsz-utana1.jpg", cim: "Tetőtér-beépítés gipszkartonnal – előtte / utána" }, { elotte: "img/gipsz-elotte2.jpg", utana: "img/gipsz-utana2.jpg", cim: "Válaszfal építése gipszkartonnal – előtte / utána" }, { elotte: "img/gipsz-elotte3.jpg", utana: "img/gipsz-utana3.jpg", cim: "Álmennyezet LED-világítással – előtte / utána" }],
       cim: "Gipszkartonozás gyorsan, tiszta munkával",
       alcim: "Válaszfal, álmennyezet, tetőtér-beépítés – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
