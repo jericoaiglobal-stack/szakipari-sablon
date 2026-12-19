@@ -71,7 +71,7 @@ window.SITE = {
     },
     villany: {
       cegNev: "Mintavillany Kft.", heroKep: "img/hero-villany.jpg", heroVideo: "video/hero-villany.mp4",
-      elotteUtana: [{ elotte: "img/villany-elotte1.jpg", utana: "img/villany-utana1.jpg", cim: "Elosztótábla cseréje és falba süllyesztett vezetékek – előtte / utána" }],
+      elotteUtana: [{ elotte: "img/villany-elotte1.jpg", utana: "img/villany-utana1.jpg", cim: "Elosztótábla cseréje és falba süllyesztett vezetékek – előtte / utána" }, { elotte: "img/villany-elotte2.jpg", utana: "img/villany-utana2.jpg", cim: "Nappali teljes felújítása LED-spotokkal – előtte / utána" }],
       cim: "Villanyszerelés biztonságosan, szabványosan",
       alcim: "Felújítás, hibaelhárítás, mérőhely-kialakítás – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
