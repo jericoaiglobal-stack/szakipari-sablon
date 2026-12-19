@@ -44,7 +44,7 @@ window.SITE = {
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
       referenciaKepek: ["img/festo-munka1.jpg", "img/festo-munka2.jpg", "img/festo-munka3.jpg"],
-      elotteUtana: [{ elotte: "img/festo-elotte1.jpg", utana: "img/festo-utana1.jpg", cim: "Lakószoba festése – előtte / utána" }, { elotte: "img/festo-elotte2.jpg", utana: "img/festo-utana2.jpg", cim: "Lakás és konyha felújító festése – előtte / utána" }],
+      elotteUtana: [{ elotte: "img/festo-elotte1.jpg", utana: "img/festo-utana1.jpg", cim: "Lakószoba festése – előtte / utána" }, { elotte: "img/festo-elotte2.jpg", utana: "img/festo-utana2.jpg", cim: "Lakás és konyha felújító festése – előtte / utána" }, { elotte: "img/festo-elotte3.jpg", utana: "img/festo-utana3.jpg", cim: "Családi ház homlokzatfestése – előtte / utána" }],
       referenciak: ["Háromszobás lakás festése – 85 m²", "Családi ház homlokzat – 210 m²", "Iroda felújító festés – 150 m²"]
     },
     gipszkarton: {
