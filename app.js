@@ -3,6 +3,7 @@
   /* Szakmánkénti demó-cégnév és fejlécfotó: csomag.cegNev, csomag.heroKep (más szakmánál a tetős fotó nem jelenik meg) */
   if (p.cegNev) c = Object.assign({}, c, { nev: p.cegNev });
   (function () { var h = document.querySelector(".hero"); if (!h) return; if (p.heroKep) h.style.backgroundImage = "url(\"" + p.heroKep + "\")"; else if (sk !== S.szakma) h.style.backgroundImage = "linear-gradient(135deg,var(--s),#1e3a5f)"; })();
+  (function () { var im = document.querySelector("#rolunk img"); if (im && p.rolunkKep) { im.src = p.rolunkKep; if (p.rolunkAlt) im.alt = p.rolunkAlt; } })();
   var r = document.documentElement.style;
   var qs = new URLSearchParams(location.search).get("szin"); if (qs && S.szinsemak && S.szinsemak[qs]) S.szinek = S.szinsemak[qs];
   r.setProperty("--s", S.szinek.sotet); r.setProperty("--k", S.szinek.kiemelt); r.setProperty("--h", S.szinek.hatter);
