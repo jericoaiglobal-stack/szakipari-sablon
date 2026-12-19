@@ -26,7 +26,7 @@ window.SITE = {
       referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Állókorcos lemeztető családi házra – 180 m²"]
     },
     festo: {
-      cegNev: "Mintafestő Kft.", heroKep: "img/hero-festo.jpg", heroVideo: "video/hero-festo.mp4",
+      cegNev: "Mintafestő Kft.", heroKep: "img/hero-festo.jpg", rolunkKep: "img/rolunk-festo.jpg", rolunkAlt: "Festőcsapatunk egy frissen festett nappaliban", heroVideo: "video/hero-festo.mp4",
       cim: "Precíz festés-mázolás, tiszta munkával",
       alcim: "Lakásfestés, tapétázás, homlokzatfestés – ingyenes felméréssel, fix áras ajánlattal.",
       szolgaltatasok: [
@@ -48,7 +48,7 @@ window.SITE = {
       referenciak: ["Háromszobás lakás festése – 85 m²", "Családi ház homlokzat – 210 m²", "Iroda felújító festés – 150 m²"]
     },
     gipszkarton: {
-      cegNev: "Mintagipsz Kft.", heroKep: "img/hero-gipsz.jpg", heroVideo: "video/hero-gipsz.mp4",
+      cegNev: "Mintagipsz Kft.", heroKep: "img/hero-gipsz.jpg", rolunkKep: "img/rolunk-gipsz.jpg", rolunkAlt: "Gipszkartonos csapatunk egy kész tetőtérben", heroVideo: "video/hero-gipsz.mp4",
       elotteUtana: [{ elotte: "img/gipsz-elotte1.jpg", utana: "img/gipsz-utana1.jpg", cim: "Tetőtér-beépítés gipszkartonnal – előtte / utána" }, { elotte: "img/gipsz-elotte2.jpg", utana: "img/gipsz-utana2.jpg", cim: "Válaszfal építése gipszkartonnal – előtte / utána" }, { elotte: "img/gipsz-elotte3.jpg", utana: "img/gipsz-utana3.jpg", cim: "Álmennyezet LED-világítással – előtte / utána" }],
       cim: "Gipszkartonozás gyorsan, tiszta munkával",
       alcim: "Válaszfal, álmennyezet, tetőtér-beépítés – ingyenes felméréssel, fix áras ajánlattal.",
@@ -70,7 +70,7 @@ window.SITE = {
       referenciak: ["Tetőtér-beépítés – 95 m²", "Irodai válaszfalak – 60 fm", "Álmennyezet LED-sávval – 40 m²"]
     },
     villany: {
-      cegNev: "Mintavillany Kft.", heroKep: "img/hero-villany.jpg", heroVideo: "video/hero-villany.mp4",
+      cegNev: "Mintavillany Kft.", heroKep: "img/hero-villany.jpg", rolunkKep: "img/rolunk-villany.jpg", rolunkAlt: "Villanyszerelő csapatunk egy új elosztótábla mellett", heroVideo: "video/hero-villany.mp4",
       elotteUtana: [{ elotte: "img/villany-elotte1.jpg", utana: "img/villany-utana1.jpg", cim: "Elosztótábla cseréje és falba süllyesztett vezetékek – előtte / utána" }, { elotte: "img/villany-elotte2.jpg", utana: "img/villany-utana2.jpg", cim: "Nappali teljes felújítása LED-spotokkal – előtte / utána" }, { elotte: "img/villany-elotte3.jpg", utana: "img/villany-utana3.jpg", cim: "Konyha villanyszerelése rejtett vezetékekkel, LED-világítással – előtte / utána" }],
       cim: "Villanyszerelés biztonságosan, szabványosan",
       alcim: "Felújítás, hibaelhárítás, mérőhely-kialakítás – ingyenes felméréssel, fix áras ajánlattal.",
@@ -92,7 +92,7 @@ window.SITE = {
       referenciak: ["Családi ház teljes felújítás – 120 m²", "Mérőhely-áthelyezés – 3 fázis", "Üzlethelyiség LED-világítás – 80 m²"]
     },
     burkolo: {
-      heroKep: "img/hero-burkolo.jpg", heroVideo: "video/hero-burkolo.mp4",
+      heroKep: "img/hero-burkolo.jpg", rolunkKep: "img/rolunk-burkolo.jpg", rolunkAlt: "Burkoló csapatunk egy frissen burkolt fürdőszobában", heroVideo: "video/hero-burkolo.mp4",
       elotteUtana: [{ elotte: "img/burkolo-elotte1.jpg", utana: "img/burkolo-utana1.jpg", cim: "Fürdőszoba teljes újraburkolása – előtte / utána" },
         { elotte: "img/burkolo-elotte2.jpg", utana: "img/burkolo-utana2.jpg", cim: "Konyha új csempe és padlóburkolat – előtte / utána" },
         { elotte: "img/burkolo-elotte3.jpg", utana: "img/burkolo-utana3.jpg", cim: "Nappali nagyformátumú padlólap – előtte / utána" }],
