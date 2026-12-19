@@ -66,7 +66,7 @@ window.SITE = {
         ["Nagy kosszal jár a munka?", "Száraz technológia, a munkaterületet takarítva adjuk át."],
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
-      referenciaKepek: ["img/gipsz-munka2.jpg", "", "img/gipsz-munka1.jpg"],
+      referenciaKepek: ["img/gipsz-munka2.jpg", "img/gipsz-munka3.jpg", "img/gipsz-munka1.jpg"],
       referenciak: ["Tetőtér-beépítés – 95 m²", "Irodai válaszfalak – 60 fm", "Álmennyezet LED-sávval – 40 m²"]
     },
     villany: {
