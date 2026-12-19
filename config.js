@@ -96,7 +96,7 @@ window.SITE = {
       elotteUtana: [{ elotte: "img/burkolo-elotte1.jpg", utana: "img/burkolo-utana1.jpg", cim: "Fürdőszoba teljes újraburkolása – előtte / utána" },
         { elotte: "img/burkolo-elotte2.jpg", utana: "img/burkolo-utana2.jpg", cim: "Konyha új csempe és padlóburkolat – előtte / utána" },
         { elotte: "img/burkolo-elotte3.jpg", utana: "img/burkolo-utana3.jpg", cim: "Nappali nagyformátumú padlólap – előtte / utána" }],
-      referenciaKepek: ["img/burkolo-munka1.jpg", "img/burkolo-munka2.jpg", ""],
+      referenciaKepek: ["img/burkolo-munka1.jpg", "img/burkolo-munka2.jpg", "img/burkolo-munka3.jpg"],
       cegNev: "Mintaburkoló Kft.",
       cim: "Burkolás precízen, tartós minőségben",
       alcim: "Fürdőszoba, konyha, terasz – ingyenes felméréssel, fix áras ajánlattal.",
