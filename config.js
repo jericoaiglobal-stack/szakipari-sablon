@@ -89,7 +89,7 @@ window.SITE = {
       referenciak: ["Családi ház teljes felújítás – 120 m²", "Mérőhely-áthelyezés – 3 fázis", "Üzlethelyiség LED-világítás – 80 m²"]
     },
     burkolo: {
-      heroKep: "img/hero-burkolo.jpg",
+      heroKep: "img/hero-burkolo.jpg", heroVideo: "video/hero-burkolo.mp4",
       referenciaKepek: ["img/burkolo-munka1.jpg", "img/burkolo-munka2.jpg", ""],
       cegNev: "Mintaburkoló Kft.",
       cim: "Burkolás precízen, tartós minőségben",
