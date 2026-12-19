@@ -88,7 +88,7 @@ window.SITE = {
         ["Vállalnak sürgős hibaelhárítást?", "Igen, hibaelhárításra lehetőség szerint még aznap kimegyünk."],
         ["Van garancia a munkára?", "Igen, a kivitelezésre írásos garanciát adunk."]
       ],
-      referenciaKepek: ["img/villany-munka2.jpg", "img/villany-munka1.jpg", ""],
+      referenciaKepek: ["img/villany-munka2.jpg", "img/villany-munka1.jpg", "img/villany-munka3.jpg"],
       referenciak: ["Családi ház teljes felújítás – 120 m²", "Mérőhely-áthelyezés – 3 fázis", "Üzlethelyiség LED-világítás – 80 m²"]
     },
     burkolo: {
