@@ -23,7 +23,7 @@ window.SITE = {
       ],
       referenciaKepek: ["img/munka1.jpg", "img/munka3.jpg", "img/munka2.jpg"] /* opcionális fotók a Munkáinkhoz; üres = SVG */,
       heroVideo: "video/hero.mp4" /* opcionális videós fejléc (MP4, hang nélkül); üres = állókép */,
-      referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Lemeztető csarnokra – 420 m²"]
+      referenciak: ["Családi ház, cseréptető – 180 m²", "Ikerház felújítás – 140 m²", "Állókorcos lemeztető családi házra – 180 m²"]
     },
     festo: {
       cegNev: "Mintafestő Kft.", heroKep: "img/hero-festo.jpg", heroVideo: "video/hero-festo.mp4",
