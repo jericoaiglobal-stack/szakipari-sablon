@@ -1,0 +1,24 @@
+# Szakipari weboldal – Jerico Ai infinity
+
+> Kulcsrakész, mobilbarát weboldal szakipari vállalkozásoknak, élő demóval 5 szakmára: tetőfedő, festő, gipszkartonos, villanyszerelő, burkoló.
+
+## Ár
+
+- Eredeti ár: 99 900 Ft
+- Bevezető ár: 60 000 Ft
+
+## Tartalom
+
+- Szolgáltatások, Miért mi?, Munkáink (előtte–utána), Vélemények, Rólunk, Szolgáltatási terület, Gyakori kérdések, Ajánlatkérés
+- Szakmaváltás a demóban: ?szakma=festo, ?szakma=gipszkarton, ?szakma=villany, ?szakma=burkolo
+
+## Fontos
+
+- A demóban szereplő cég, adatok és vélemények kitaláltak.
+- A demó ajánlatkérő űrlapja nem küld adatot; éles oldalon e-mailhez vagy űrlapszolgáltatáshoz köthető.
+
+## Linkek
+
+- Demó: https://jericoaiglobal-stack.github.io/szakipari-sablon/
+- Jerico Ai infinity: https://jericoaiinfinity.hu
+- JERICO BOOKING időpontfoglaló: https://jerico-booking.hu

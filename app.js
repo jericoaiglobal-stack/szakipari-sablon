@@ -16,7 +16,7 @@
     var o = { "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", name: c.nev, description: p.alcim, telephone: c.telefon, email: c.email, address: c.cim, areaServed: c.terulet, url: location.origin + location.pathname };
     if (c.logo) o.logo = c.logo; ld.textContent = JSON.stringify(o).replace(/</g, "\u003c"); document.head.appendChild(ld); })();
   $("logo").innerHTML = logo; $("logo2").innerHTML = logo;
-  document.title = c.nev + " – " + p.cim;
+  document.title = c.nev + " – " + p.cim + " | Szakipari weboldal demó";
   $("h1").textContent = p.cim; $("h2").textContent = p.alcim;
   $("sz").innerHTML = p.szolgaltatasok.map(function (s) { return '<div class="card"><h3>' + esc(s[0]) + "</h3><p>" + esc(s[1]) + "</p></div>"; }).join("");
   $("el").innerHTML = S.elonyok.map(function (e) { return '<div class="card"><div class="ic">' + svg(e[0]) + "</div><h3>" + esc(e[1]) + "</h3></div>"; }).join("");

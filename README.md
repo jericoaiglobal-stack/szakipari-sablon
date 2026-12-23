@@ -3,6 +3,8 @@
 Eladható, mobilbarát weboldal-sablon szakiknak (tetőfedő, festő, gipszkartonos, villanyszerelő, burkoló).
 Demó: https://jericoaiglobal-stack.github.io/szakipari-sablon/ (szakmaváltás: `?szakma=festo` stb.)
 
+Ár: eredeti ár 99 900 Ft, bevezető ár 60 000 Ft (Jerico Ai infinity, https://jericoaiinfinity.hu).
+
 ## Átírás a vevő adataira – csak a `config.js`
 1. `ceg`: név, telefon, e-mail, szolgáltatási terület, cím, opcionális `logo` (kép URL).
 2. `szinek`: `sotet` (fő szín), `kiemelt` (gombok), `hatter`.
