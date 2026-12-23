@@ -22,3 +22,5 @@
 - Demó: https://jericoaiglobal-stack.github.io/szakipari-sablon/
 - Jerico Ai infinity: https://jericoaiinfinity.hu
 - JERICO BOOKING időpontfoglaló: https://jerico-booking.hu
+
+- Chatbot, hívás gomb, WhatsApp gomb, Google térkép és kattintható referencia-album (lightbox, előtte–utána képekkel) is van a demóban.

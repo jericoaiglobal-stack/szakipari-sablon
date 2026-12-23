@@ -81,3 +81,103 @@
   h.insertBefore(el, h.firstChild);
   var pr = el.play && el.play(); if (pr && pr.catch) pr.catch(function () {});
 })();
+
+/* Chatbot + hívás/WhatsApp gombok + Google térkép + referencia-album (lightbox) */
+(function(){
+ var S=window.SITE||{},c=S.ceg||{},q=new URLSearchParams(location.search).get("szakma"),sk=(q&&S.csomagok&&S.csomagok[q])?q:S.szakma,p=(S.csomagok||{})[sk]||{};
+ if(p.cegNev)c=Object.assign({},c,{nev:p.cegNev});
+ var digits=(c.telefon||"").replace(/\D/g,""), tel="tel:+"+digits;
+ var wa="https://wa.me/"+digits+"?text="+encodeURIComponent("Szia! Ajánlatot szeretnék kérni. ("+(c.nev||"")+" weboldaláról írok.)");
+ function esc(t){return String(t).replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]})}
+ var st=document.createElement("style");st.textContent=
+ ".fab-stack{position:fixed;right:14px;bottom:84px;z-index:70;display:flex;flex-direction:column;gap:10px}"+
+ ".fab{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;border:0;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.28);font-size:24px}"+
+ ".fab.call{background:var(--s,#0f2340)}.fab.wa{background:#25d366}.fab.chat{background:var(--k,#f28c1b)}"+
+ "@media(min-width:900px){.fab-stack{bottom:20px}}"+
+ ".chat-panel{position:fixed;right:14px;bottom:250px;z-index:71;width:min(360px,calc(100vw - 28px));max-height:min(520px,70vh);display:none;flex-direction:column;background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.3);overflow:hidden}"+
+ ".chat-panel.open{display:flex}.chat-head{background:var(--s,#0f2340);color:#fff;padding:14px 16px;font-weight:700}.chat-head small{display:block;font-weight:400;opacity:.85}"+
+ ".chat-log{padding:14px;overflow:auto;display:flex;flex-direction:column;gap:8px;background:#f5f7fa;min-height:180px}"+
+ ".msg{max-width:88%;padding:10px 12px;border-radius:14px;line-height:1.4}.msg.bot{background:#fff;align-self:flex-start}.msg.me{background:var(--k,#f28c1b);color:#fff;align-self:flex-end}"+
+ ".chat-quick{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px}.chat-quick button{border:1px solid #c9d1dc;background:#fff;border-radius:99px;padding:7px 10px;cursor:pointer}"+
+ ".chat-form{display:flex;gap:8px;padding:12px;border-top:1px solid #e5e9f0}.chat-form input{flex:1}.chat-form button{background:var(--k,#f28c1b);color:#fff;border:0;border-radius:10px;padding:0 16px;font-weight:700;cursor:pointer}"+
+ ".map-wrap{margin-top:16px;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.12)}.map-wrap iframe{width:100%;height:340px;border:0;display:block}"+
+ "#rf .ref{cursor:zoom-in}#rf .ref:focus-visible{outline:3px solid var(--k,#f28c1b);outline-offset:3px}"+
+ ".album-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}.album-bar button{background:var(--s,#0f2340);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer}"+
+ ".lightbox{position:fixed;inset:0;z-index:90;background:rgba(5,12,24,.94);display:none;place-items:center;padding:18px}.lightbox.open{display:grid}"+
+ ".lightbox figure{margin:0;max-width:min(1000px,100%);text-align:center;color:#fff}.lightbox img{max-width:100%;max-height:76vh;border-radius:14px;object-fit:contain}"+
+ ".lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:24px;cursor:pointer}.lb-prev{left:14px}.lb-next{right:14px}.lb-close{top:16px;right:16px;transform:none}";
+ document.head.appendChild(st);
+ var tt=document.getElementById("totop"); if(tt){tt.style.right="auto";tt.style.left="16px"}
+ /* Google térkép a szolgáltatási területhez */
+ var ter=document.getElementById("ter");
+ if(ter&&ter.querySelector(".map-wrap iframe")){var _f=ter.querySelector(".map-wrap iframe");_f.src="https://maps.google.com/maps?q="+encodeURIComponent(c.cim||c.terulet||"Kecskemét")+"&z=11&output=embed";_f.title="Google térkép – "+(c.cim||"")}else if(ter){
+   var hely=c.cim||c.terulet||"Kecskemét";
+   var mw=document.createElement("div");mw.className="map-wrap";
+   mw.innerHTML='<iframe title="Google térkép – '+esc(hely)+'" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q='+encodeURIComponent(hely)+'&z=11&output=embed"></iframe>';
+   ter.appendChild(mw);
+   var mp=document.createElement("p");mp.innerHTML='<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(hely)+'">Útvonaltervezés Google Térképen</a>';
+   ter.appendChild(mp);
+ }
+ /* Referencia-album: képek gyűjtése + lightbox */
+ var kepek=[];
+ (p.referenciaKepek||[]).forEach(function(src,i){kepek.push({src:src,cim:(p.referenciak||[])[i]||"Referencia munka"})});
+ var eu=p.elotteUtana||(sk===S.szakma?(S.elotteUtana||[]):[]);
+ eu.forEach(function(x){if(x.elotte)kepek.push({src:x.elotte,cim:(x.cim||"Referencia")+" – előtte"});if(x.utana)kepek.push({src:x.utana,cim:(x.cim||"Referencia")+" – utána"})});
+ var lb=document.createElement("div");lb.className="lightbox";lb.setAttribute("role","dialog");lb.setAttribute("aria-modal","true");lb.setAttribute("aria-label","Referencia album");
+ lb.innerHTML='<button class="lb-btn lb-close" aria-label="Bezárás">×</button><button class="lb-btn lb-prev" aria-label="Előző kép">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-btn lb-next" aria-label="Következő kép">›</button>';
+ document.body.appendChild(lb);
+ var idx=0,img=lb.querySelector("img"),cap=lb.querySelector("figcaption");
+ function show(i){if(!kepek.length)return;idx=(i+kepek.length)%kepek.length;img.src=kepek[idx].src;img.alt=kepek[idx].cim;cap.textContent=kepek[idx].cim+" ("+(idx+1)+"/"+kepek.length+")";lb.classList.add("open")}
+ function hide(){lb.classList.remove("open");img.removeAttribute("src")}
+ lb.querySelector(".lb-close").onclick=hide;
+ lb.querySelector(".lb-prev").onclick=function(){show(idx-1)};
+ lb.querySelector(".lb-next").onclick=function(){show(idx+1)};
+ lb.addEventListener("click",function(e){if(e.target===lb)hide()});
+ document.addEventListener("keydown",function(e){if(!lb.classList.contains("open"))return;if(e.key==="Escape")hide();if(e.key==="ArrowLeft")show(idx-1);if(e.key==="ArrowRight")show(idx+1)});
+ var rf=document.getElementById("rf");
+ if(rf&&kepek.length){
+   var bar=document.createElement("div");bar.className="album-bar";
+   bar.innerHTML='<button type="button">📷 Referencia-album megnyitása ('+kepek.length+' kép)</button><span>Kattints egy képre a nagyításhoz, nyilakkal lapozhatsz.</span>';
+   rf.parentNode.insertBefore(bar,rf);
+   bar.querySelector("button").onclick=function(){show(0)};
+   Array.prototype.forEach.call(rf.querySelectorAll(".ref"),function(el,i){el.tabIndex=0;el.setAttribute("role","button");el.setAttribute("aria-label","Referencia kép nagyítása: "+((p.referenciak||[])[i]||""));el.addEventListener("click",function(){show(i)});el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(i)}})});
+ }
+ /* Chatbot */
+ var panel=document.createElement("div");panel.className="chat-panel";panel.setAttribute("aria-label","Chatbot");
+ panel.innerHTML='<div class="chat-head">💬 ' + esc(c.nev||"Chatbot") + ' asszisztens<small>Demó chatbot – nem küld adatot, azonnal válaszol a gyakori kérdésekre.</small></div>'+
+ '<div class="chat-log" aria-live="polite"></div><div class="chat-quick"></div>'+
+ '<form class="chat-form"><input aria-label="Üzenet a chatbotnak" placeholder="Írd ide a kérdésed…" autocomplete="off"><button>Küldés</button></form>';
+ document.body.appendChild(panel);
+ var log=panel.querySelector(".chat-log"),quick=panel.querySelector(".chat-quick"),form=panel.querySelector(".chat-form"),input=form.querySelector("input");
+ function add(txt,who){var d=document.createElement("div");d.className="msg "+who;d.innerHTML=txt;log.appendChild(d);log.scrollTop=log.scrollHeight}
+ function valasz(q){
+   q=q.toLowerCase();
+   var szolg=(p.szolgaltatasok||[]).map(function(s){return s[0]}).join(", ");
+   if(/ár|mennyibe|költség|díj/.test(q))return "Pontos árat ingyenes helyszíni felmérés után, fix áras ajánlatban adunk. Hívj minket: <a href='"+tel+"'>"+esc(c.telefon)+"</a>, vagy kérj ajánlatot az űrlapon.";
+   if(/felmérés|kiszáll/.test(q))return "A helyszíni felmérés és az árajánlat ingyenes, kötelezettség nélkül. Időpontért hívj: <a href='"+tel+"'>"+esc(c.telefon)+"</a>.";
+   if(/terület|hol|kecskemét|kiszállás/.test(q))return "Szolgáltatási területünk: "+esc(c.terulet||"")+". A térképet a Szolgáltatási terület résznél találod.";
+   if(/garancia/.test(q))return "A kivitelezésre írásos garanciát adunk.";
+   if(/szolgáltat|mit vállal|munka/.test(q))return "Szolgáltatásaink: "+esc(szolg)+".";
+   if(/referencia|kép|album|munká/.test(q))return "Nézd meg a Munkáink részt: <a href='#munkak'>referencia-album előtte–utána képekkel</a>.";
+   if(/whatsapp/.test(q))return "Írj WhatsAppon: <a target='_blank' rel='noopener' href='"+wa+"'>WhatsApp megnyitása</a>.";
+   if(/telefon|hív|kapcsolat|elérhet/.test(q))return "Telefon: <a href='"+tel+"'>"+esc(c.telefon)+"</a><br>E-mail: "+esc(c.email||"")+"<br>Cím: "+esc(c.cim||"");
+   if(/ajánlat|időpont|jelentkez/.test(q))return "Ajánlatkéréshez töltsd ki az <a href='#kapcs'>űrlapot</a>, vagy hívj minket: <a href='"+tel+"'>"+esc(c.telefon)+"</a>.";
+   if(/sürgős|beázás|azonnal/.test(q))return "Sürgős esetben hívj azonnal: <a href='"+tel+"'>"+esc(c.telefon)+"</a>.";
+   var gy=(p.gyik||[]).filter(function(x){return q.split(/\s+/).some(function(w){return w.length>3&&(x[0]+" "+x[1]).toLowerCase().indexOf(w)>-1})})[0];
+   if(gy)return esc(gy[1]);
+   return "Ebben a demóban erre nem tudok biztos választ adni. Hívj minket: <a href='"+tel+"'>"+esc(c.telefon)+"</a>, írj WhatsAppon, vagy kérj ajánlatot az űrlapon – éles oldalon a chatbot a vállalkozás adataira tanítható.";
+ }
+ function kerdez(q){add(esc(q),"me");setTimeout(function(){add(valasz(q),"bot")},250)}
+ ["Mennyibe kerül?","Ingyenes a felmérés?","Hol dolgoztok?","Van garancia?","Referenciák"].forEach(function(t){
+   var b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=function(){kerdez(t)};quick.appendChild(b);
+ });
+ form.addEventListener("submit",function(e){e.preventDefault();var v=input.value.trim();if(!v)return;input.value="";kerdez(v)});
+ var greeted=false;
+ var stack=document.createElement("div");stack.className="fab-stack";
+ stack.innerHTML='<a class="fab call" href="'+tel+'" aria-label="Hívás: '+esc(c.telefon)+'">📞</a>'+
+ '<a class="fab wa" target="_blank" rel="noopener" href="'+wa+'" aria-label="WhatsApp üzenet">💬</a>'+
+ '<button class="fab chat" type="button" aria-label="Chatbot megnyitása" aria-expanded="false">🤖</button>';
+ document.body.appendChild(stack);
+ var chatBtn=stack.querySelector(".chat");
+ chatBtn.onclick=function(){var open=panel.classList.toggle("open");chatBtn.setAttribute("aria-expanded",open);if(open&&!greeted){greeted=true;add("Szia! 👋 Miben segíthetek? Kérdezz árról, felmérésről, területről vagy garanciáról.","bot")}if(open)input.focus()};
+})();
