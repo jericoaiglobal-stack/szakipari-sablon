@@ -6,7 +6,7 @@ Demó: https://jericoaiglobal-stack.github.io/szakipari-sablon/ (szakmaváltás:
 Ár: eredeti ár 99 900 Ft, bevezető ár 60 000 Ft (Jerico Ai infinity, https://jericoaiinfinity.hu).
 
 ## Átírás a vevő adataira – csak a `config.js`
-1. `ceg`: név, telefon, e-mail, szolgáltatási terület, cím, opcionális `logo` (kép URL).
+1. `ceg`: név, telefon, e-mail, szolgáltatási terület, cím, opcionális `logo` (kép URL), `kozossegiMedia` (facebook / instagram / youtube / tiktok / linkedin / x profil-linkek; üres mező = a gomb nem jelenik meg, a demóban a Jerico Ai infinity profiljai szerepelnek).
 2. `szinek`: `sotet` (fő szín), `kiemelt` (gombok), `hatter`.
 3. `szakma`: `tetofedo` | `festo` | `gipszkarton` | `villany` | `burkolo`.
 4. A `csomagok` alatt az adott szakma szövegei (címsor, szolgáltatások, előnyök, vélemények, GYIK) szabadon írhatók.

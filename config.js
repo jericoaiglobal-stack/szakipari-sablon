@@ -1,6 +1,16 @@
 // Egy helyen cserélhető: cégadatok, színek, szakma tartalma.
 window.SITE = {
-  ceg: { nev: "Mintatető Kft.", telefon: "+36 20 123 4567", email: "info@mintateto.hu", terulet: "Kecskemét és 50 km-es körzete", cim: "6000 Kecskemét, Minta u. 1.", logo: "" /* opcionális: logó kép URL-je, üresen szöveges logó */, urlapMailto: false /* true: az űrlap a fenti e-mail-címre nyit levelet */ },
+  ceg: { nev: "Mintatető Kft.", telefon: "+36 20 123 4567", email: "info@mintateto.hu", terulet: "Kecskemét és 50 km-es körzete", cim: "6000 Kecskemét, Minta u. 1.", logo: "" /* opcionális: logó kép URL-je, üresen szöveges logó */, urlapMailto: false /* true: az űrlap a fenti e-mail-címre nyit levelet */,
+    /* Közösségi média gombok: írd be a vállalkozás saját profil-linkjeit; üres mező = a gomb nem jelenik meg.
+       A demóban a Jerico Ai infinity hivatalos profiljaira mutatnak. */
+    kozossegiMedia: {
+      facebook: "https://www.facebook.com/people/Jerico-Ai-Infinity/61597995867911/",
+      instagram: "https://www.instagram.com/jerico_ai_infinity",
+      youtube: "https://www.youtube.com/@jericoaiinfinity",
+      tiktok: "https://www.tiktok.com/@jerico.ai.infinity",
+      linkedin: "https://www.linkedin.com/in/john-m-biro-b6a15244a/",
+      x: "https://x.com/JericoInfinity"
+    } },
   szinek: { sotet: "#0f2340", kiemelt: "#f28c1b", hatter: "#f5f7fa" },
   szakma: "tetofedo",
   csomagok: {

@@ -14,6 +14,8 @@
   if (c.logo) logo = '<img src="' + esc(c.logo) + '" alt="' + esc(c.nev) + '" style="height:36px;width:auto;display:block">';
   (function () { var ld = document.createElement("script"); ld.type = "application/ld+json";
     var o = { "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", name: c.nev, description: p.alcim, telephone: c.telefon, email: c.email, address: c.cim, areaServed: c.terulet, url: location.origin + location.pathname };
+    var sm = Object.values(c.kozossegiMedia || {}).filter(function (u) { return /^https:\/\//.test(u || ""); });
+    if (sm.length) o.sameAs = sm;
     if (c.logo) o.logo = c.logo; ld.textContent = JSON.stringify(o).replace(/</g, "\u003c"); document.head.appendChild(ld); })();
   $("logo").innerHTML = logo; $("logo2").innerHTML = logo;
   document.title = c.nev + " – " + p.cim + " | Szakipari weboldal demó";
@@ -159,6 +161,7 @@
    if(/garancia/.test(q))return "A kivitelezésre írásos garanciát adunk.";
    if(/szolgáltat|mit vállal|munka/.test(q))return "Szolgáltatásaink: "+esc(szolg)+".";
    if(/referencia|kép|album|munká/.test(q))return "Nézd meg a Munkáink részt: <a href='#munkak'>referencia-album előtte–utána képekkel</a>.";
+   if(/közösségi|facebook|instagram|youtube|tiktok|linkedin|követ/.test(q)){var sm=c.kozossegiMedia||{},nevek={facebook:"Facebook",instagram:"Instagram",youtube:"YouTube",tiktok:"TikTok",linkedin:"LinkedIn",x:"X"},linkek=Object.keys(nevek).filter(function(k){return /^https:\/\//.test(sm[k]||"")}).map(function(k){return "<a target='_blank' rel='noopener' href='"+esc(sm[k])+"'>"+nevek[k]+"</a>"});return linkek.length?"Kövess minket: "+linkek.join(" · ")+".":"Közösségi profiljaink hamarosan elérhetők."}
    if(/whatsapp/.test(q))return "Írj WhatsAppon: <a target='_blank' rel='noopener' href='"+wa+"'>WhatsApp megnyitása</a>.";
    if(/telefon|hív|kapcsolat|elérhet/.test(q))return "Telefon: <a href='"+tel+"'>"+esc(c.telefon)+"</a><br>E-mail: "+esc(c.email||"")+"<br>Cím: "+esc(c.cim||"");
    if(/ajánlat|időpont|jelentkez/.test(q))return "Ajánlatkéréshez töltsd ki az <a href='#kapcs'>űrlapot</a>, vagy hívj minket: <a href='"+tel+"'>"+esc(c.telefon)+"</a>.";
@@ -180,4 +183,27 @@
  document.body.appendChild(stack);
  var chatBtn=stack.querySelector(".chat");
  chatBtn.onclick=function(){var open=panel.classList.toggle("open");chatBtn.setAttribute("aria-expanded",open);if(open&&!greeted){greeted=true;add("Szia! 👋 Miben segíthetek? Kérdezz árról, felmérésről, területről vagy garanciáról.","bot")}if(open)input.focus()};
+})();
+
+/* Közösségi média gombok: config.js -> ceg.kozossegiMedia (üres mező = gomb nem jelenik meg) */
+(function () {
+  var S = window.SITE || {}, c = S.ceg || {}, sm = c.kozossegiMedia || {};
+  var PLATFORMS = [
+    ["facebook", "Facebook", '<path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/>'],
+    ["instagram", "Instagram", '<path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.1 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/>'],
+    ["youtube", "YouTube", '<path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.5v-7l6 3.5-6 3.5z"/>'],
+    ["tiktok", "TikTok", '<path d="M16.6 3c.4 2 1.8 3.4 3.9 3.6v3c-1.5 0-2.9-.5-3.9-1.3v6.2c0 3.4-2.4 5.5-5.4 5.5A5.3 5.3 0 0 1 6 14.7c0-3 2.4-5.3 5.6-5.1v3.1c-1.4-.3-2.6.7-2.6 2 0 1.2.9 2.1 2.1 2.1 1.3 0 2.4-1 2.4-2.7V3h3.1z"/>'],
+    ["linkedin", "LinkedIn", '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm6 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9V9z"/>'],
+    ["x", "X", '<path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.3 21H1l7.8-8.9L1.5 3h6.9l4.7 5.7L17.7 3zm-1.2 16h1.9L7.1 4.9H5.1L16.5 19z"/>']
+  ];
+  function esc(t) { return String(t).replace(/[&<>"']/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]; }); }
+  var active = PLATFORMS.filter(function (pl) { return /^https:\/\/[^\s"'<>]+$/.test(sm[pl[0]] || ""); });
+  var html = active.map(function (pl) {
+    return '<a class="social-btn" data-social-link="' + pl[0] + '" href="' + esc(sm[pl[0]]) + '" target="_blank" rel="noopener" aria-label="' + pl[1] + ' (új ablakban nyílik)"><svg viewBox="0 0 24 24" aria-hidden="true">' + pl[2] + "</svg></a>";
+  }).join("");
+  document.querySelectorAll("[data-social]").forEach(function (bar) {
+    var cim = bar.querySelector(".social-cim");
+    bar.innerHTML = (cim ? '<span class="social-cim">Kövess minket:</span>' : "") + html;
+    bar.style.display = active.length ? "" : "none";
+  });
 })();
