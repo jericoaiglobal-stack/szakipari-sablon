@@ -22,6 +22,7 @@
 - Demó: https://jericoaiglobal-stack.github.io/szakipari-sablon/
 - Jerico Ai infinity: https://jericoaiinfinity.hu
 - JERICO BOOKING időpontfoglaló: https://jerico-booking.hu
+- TikTok: https://www.tiktok.com/@jerico.ai.infinity
 
 - Chatbot, hívás gomb, WhatsApp gomb, Google térkép és kattintható referencia-album (lightbox, előtte–utána képekkel) is van a demóban.
 - Beköthető közösségi média gombok (Facebook, Instagram, YouTube, TikTok, LinkedIn, X, Threads, Pinterest) az oldal tetején és a láblécben; a linkek a config.js `ceg.kozossegiMedia` mezőjében cserélhetők, üres mezőnél a gomb nem jelenik meg. A demóban a Jerico Ai infinity hivatalos profiljaira mutatnak.
