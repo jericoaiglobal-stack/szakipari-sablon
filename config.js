@@ -4,12 +4,14 @@ window.SITE = {
     /* Közösségi média gombok: írd be a vállalkozás saját profil-linkjeit; üres mező = a gomb nem jelenik meg.
        A demóban a Jerico Ai infinity hivatalos profiljaira mutatnak. */
     kozossegiMedia: {
-      facebook: "https://www.facebook.com/people/Jerico-Ai-Infinity/61597995867911/",
+      facebook: "https://www.facebook.com/profile.php?id=61597864265573",
       instagram: "https://www.instagram.com/jerico_ai_infinity",
       youtube: "https://www.youtube.com/@jericoaiinfinity",
       tiktok: "https://www.tiktok.com/@jerico.ai.infinity",
       linkedin: "https://www.linkedin.com/in/john-m-biro-b6a15244a/",
-      x: "https://x.com/JericoInfinity"
+      x: "https://x.com/JericoInfinity",
+      threads: "https://www.threads.com/@jerico.ai.infinity",
+      pinterest: "https://hu.pinterest.com/jericoaiinfinity/"
     } },
   szinek: { sotet: "#0f2340", kiemelt: "#f28c1b", hatter: "#f5f7fa" },
   szakma: "tetofedo",

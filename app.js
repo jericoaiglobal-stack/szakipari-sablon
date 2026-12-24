@@ -161,7 +161,7 @@
    if(/garancia/.test(q))return "A kivitelezésre írásos garanciát adunk.";
    if(/szolgáltat|mit vállal|munka/.test(q))return "Szolgáltatásaink: "+esc(szolg)+".";
    if(/referencia|kép|album|munká/.test(q))return "Nézd meg a Munkáink részt: <a href='#munkak'>referencia-album előtte–utána képekkel</a>.";
-   if(/közösségi|facebook|instagram|youtube|tiktok|linkedin|követ/.test(q)){var sm=c.kozossegiMedia||{},nevek={facebook:"Facebook",instagram:"Instagram",youtube:"YouTube",tiktok:"TikTok",linkedin:"LinkedIn",x:"X"},linkek=Object.keys(nevek).filter(function(k){return /^https:\/\//.test(sm[k]||"")}).map(function(k){return "<a target='_blank' rel='noopener' href='"+esc(sm[k])+"'>"+nevek[k]+"</a>"});return linkek.length?"Kövess minket: "+linkek.join(" · ")+".":"Közösségi profiljaink hamarosan elérhetők."}
+   if(/közösségi|facebook|instagram|youtube|tiktok|linkedin|threads|pinterest|követ/.test(q)){var sm=c.kozossegiMedia||{},nevek={facebook:"Facebook",instagram:"Instagram",youtube:"YouTube",tiktok:"TikTok",linkedin:"LinkedIn",x:"X",threads:"Threads",pinterest:"Pinterest"},linkek=Object.keys(nevek).filter(function(k){return /^https:\/\//.test(sm[k]||"")}).map(function(k){return "<a target='_blank' rel='noopener' href='"+esc(sm[k])+"'>"+nevek[k]+"</a>"});return linkek.length?"Kövess minket: "+linkek.join(" · ")+".":"Közösségi profiljaink hamarosan elérhetők."}
    if(/whatsapp/.test(q))return "Írj WhatsAppon: <a target='_blank' rel='noopener' href='"+wa+"'>WhatsApp megnyitása</a>.";
    if(/telefon|hív|kapcsolat|elérhet/.test(q))return "Telefon: <a href='"+tel+"'>"+esc(c.telefon)+"</a><br>E-mail: "+esc(c.email||"")+"<br>Cím: "+esc(c.cim||"");
    if(/ajánlat|időpont|jelentkez/.test(q))return "Ajánlatkéréshez töltsd ki az <a href='#kapcs'>űrlapot</a>, vagy hívj minket: <a href='"+tel+"'>"+esc(c.telefon)+"</a>.";
@@ -194,7 +194,9 @@
     ["youtube", "YouTube", '<path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.5v-7l6 3.5-6 3.5z"/>'],
     ["tiktok", "TikTok", '<path d="M16.6 3c.4 2 1.8 3.4 3.9 3.6v3c-1.5 0-2.9-.5-3.9-1.3v6.2c0 3.4-2.4 5.5-5.4 5.5A5.3 5.3 0 0 1 6 14.7c0-3 2.4-5.3 5.6-5.1v3.1c-1.4-.3-2.6.7-2.6 2 0 1.2.9 2.1 2.1 2.1 1.3 0 2.4-1 2.4-2.7V3h3.1z"/>'],
     ["linkedin", "LinkedIn", '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm6 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9V9z"/>'],
-    ["x", "X", '<path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.3 21H1l7.8-8.9L1.5 3h6.9l4.7 5.7L17.7 3zm-1.2 16h1.9L7.1 4.9H5.1L16.5 19z"/>']
+    ["x", "X", '<path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.3 21H1l7.8-8.9L1.5 3h6.9l4.7 5.7L17.7 3zm-1.2 16h1.9L7.1 4.9H5.1L16.5 19z"/>'],
+    ["threads", "Threads", '<text x="12" y="17" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial,sans-serif">@</text>'],
+    ["pinterest", "Pinterest", '<text x="12" y="18" text-anchor="middle" font-size="16" font-weight="700" font-family="Georgia,serif">P</text>']
   ];
   function esc(t) { return String(t).replace(/[&<>"']/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]; }); }
   var active = PLATFORMS.filter(function (pl) { return /^https:\/\/[^\s"'<>]+$/.test(sm[pl[0]] || ""); });
